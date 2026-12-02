@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "教育质量监测数据服务平台招投标商机"
+display_name_en: "Education Quality Monitoring Data Platform Tenders"
+short_description: "教育质量监测数据服务平台商机查询与原文核验"
+description: "查询教育质量监测数据服务平台招投标线索，核验教育质量监测、数据服务平台及采购范围，区分单纯测评服务和设备采购。"
+default_prompt: "使用 $education-quality-monitoring-data-platform-tender 查询教育质量监测数据服务平台招投标商机，说明证据和待核验事项。"
+examples_zh:
+- "查询近30天教育质量监测数据服务平台招投标商机，先展示第一页并说明待核验事项。"
+- "核验我提供的教育质量监测数据服务平台公告，整理项目范围、交付期限和资格要求。"
+- "分析教育质量监测数据服务平台招中标情况，说明样本覆盖、项目范围与金额口径。"
+examples_en:
+- "Find recent education quality monitoring data services platform tenders, starting with page one and noting unverified details."
+- "Review my education quality monitoring data services platform notice for project scope, delivery period and eligibility requirements."
+- "Analyze education quality monitoring data services platform tenders and awards, explaining sample coverage, project scope and amount definitions."
+interface:
+  display_name: "教育质量监测数据服务平台招投标商机"
+  short_description: "教育质量监测数据服务平台商机查询与原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $education-quality-monitoring-data-platform-tender 查询教育质量监测数据服务平台招投标商机，说明证据和待核验事项。"
